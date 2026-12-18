@@ -28,7 +28,7 @@
       "hero.ctaAirbnb": "Book on Airbnb",
       "hero.ctaAgoda": "Book on Agoda",
       "hero.ig": "Follow @haedam_gwangan on Instagram",
-      "hero.cap": "Living & dining, facing Gwangan Bridge",
+      "hero.cap": "Evening living room, facing Gwangan Bridge",
 
       "facts.f1v": "9F",
       "facts.f1l": "Whole private duplex · elevator",
@@ -173,7 +173,7 @@
       "hero.ctaAirbnb": "在 Airbnb 預訂",
       "hero.ctaAgoda": "在 Agoda 預訂",
       "hero.ig": "Instagram @haedam_gwangan",
-      "hero.cap": "客廳與餐廳，正對廣安大橋",
+      "hero.cap": "夜色中的客廳，正對廣安大橋",
 
       "facts.f1v": "9樓",
       "facts.f1l": "整戶複層 · 附電梯",
@@ -318,7 +318,7 @@
       "hero.ctaAirbnb": "에어비앤비에서 예약하기",
       "hero.ctaAgoda": "아고다에서 예약하기",
       "hero.ig": "인스타그램 @haedam_gwangan",
-      "hero.cap": "거실과 다이닝, 정면의 광안대교",
+      "hero.cap": "밤의 거실, 정면의 광안대교",
 
       "facts.f1v": "9층",
       "facts.f1l": "복층 독채 전체 · 엘리베이터",
