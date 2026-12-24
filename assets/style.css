@@ -622,6 +622,99 @@ button {
 }
 
 /* --------------------------------------------------------------------------
+   FAQ
+   -------------------------------------------------------------------------- */
+
+.faq {
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: clamp(28px, 5vw, 84px);
+  align-items: start;
+}
+
+.faq-intro .section-title {
+  max-width: 11em;
+}
+
+.faq-note {
+  margin: 22px 0 0;
+  max-width: 24em;
+  font-size: 0.88rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.faq-list {
+  border-top: 1px solid var(--navy);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 20px 0;
+  list-style: none;
+  cursor: pointer;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-num {
+  flex: none;
+  min-width: 1.75em;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: var(--brass);
+}
+
+.faq-q {
+  flex: 1;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.15rem, 1.6vw, 1.36rem);
+  line-height: 1.35;
+  color: var(--navy);
+  transition: color 0.25s;
+}
+.faq-item summary:hover .faq-q,
+.faq-item[open] .faq-q {
+  color: var(--navy-deep);
+}
+
+.faq-item summary::after {
+  content: "+";
+  flex: none;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--brass);
+}
+.faq-item[open] summary::after {
+  content: "\2212";
+}
+
+.faq-a {
+  padding: 0 30px 22px calc(1.75em + 16px);
+}
+.faq-a p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.85;
+  color: var(--ink);
+}
+
+/* --------------------------------------------------------------------------
    Location (navy band)
    -------------------------------------------------------------------------- */
 
@@ -1109,6 +1202,13 @@ button {
   .am-grid {
     grid-template-columns: 1fr;
   }
+  .faq-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .faq-intro .section-title {
+    max-width: 16em;
+  }
   .loc-grid {
     grid-template-columns: 1fr;
   }
@@ -1165,6 +1265,10 @@ button {
   }
   .g-num {
     font-size: 0.9rem;
+  }
+  .faq-a {
+    padding-left: 0;
+    padding-right: 0;
   }
   .lb-close {
     top: 6px;
