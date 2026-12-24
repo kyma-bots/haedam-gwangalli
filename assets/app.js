@@ -111,7 +111,7 @@
       "faq.q5": "How far is Gwangalli Beach, and can I see the drone show from the room?",
       "faq.a5": "Gwangalli Beach is about a 5-minute walk from the door, and Gwangan Bridge is directly in front of the windows. The Gwangalli drone show is usually held every Saturday (19:00 and 21:00 in winter) and may change depending on weather. It cannot be seen from inside the room, so head to the beach to watch it.",
       "faq.q6": "What are the check-in and check-out times? Is check-in self-service, and is there parking?",
-      "faq.a6": "Check-in is from 16:00 and check-out is by 11:00. Check-in is self-service: we send the door code by message on the day of arrival. There is no private parking on site; paid public parking is available nearby. Quiet hours start at 22:00, and smoking is not allowed indoors or on the terrace.",
+      "faq.a6": "Check-in is from 16:00 and check-out is by 11:00. Check-in is self-service: we send the door code by message on the day of arrival. There is no private parking on site, but a paid public parking lot sits right in front of the building (30-second walk), with 3 more public parking lots within a 2 km radius. Quiet hours start at 22:00, and smoking is not allowed indoors or on the terrace.",
       "faq.q7": "How do I book Haedam Gwangalli?",
       "faq.a7": "Book directly on Airbnb, Agoda, Booking.com or Naver. For any other questions, send us a message on Instagram (@haedam_gwangan).",
 
@@ -273,7 +273,7 @@
       "faq.q5": "離廣安里海水浴場多遠？在房裡看得到無人機秀嗎？",
       "faq.a5": "廣安里海水浴場步行約5分鐘，廣安大橋就在正前方。廣安里無人機秀原則上每週六舉行（冬季為 19:00、21:00），可能因天氣狀況調整。房內看不到無人機秀，請走到海邊觀賞。",
       "faq.q6": "入住與退房時間？是自助入住嗎？有停車位嗎？",
-      "faq.a6": "入住時間 16:00，退房時間 11:00。採自助入住，入住當天會以訊息發送門鎖密碼。館內沒有專屬停車位，附近有收費公營停車場。晚上10點後請保持安靜，室內與露台全面禁菸。",
+      "faq.a6": "入住時間 16:00，退房時間 11:00。採自助入住，入住當天會以訊息發送門鎖密碼。館內沒有專屬停車位，但住宿正前方（步行30秒）就有收費公營停車場，半徑2公里內另有3處公營停車場。晚上10點後請保持安靜，室內與露台全面禁菸。",
       "faq.q7": "如何預訂 Haedam？",
       "faq.a7": "可透過 Airbnb、Agoda、Booking.com 或 Naver 直接預訂。其他問題歡迎到 Instagram（@haedam_gwangan）私訊我們。",
 
@@ -435,7 +435,7 @@
       "faq.q5": "광안리해수욕장까지 얼마나 걸리나요? 방 안에서 드론쇼가 보이나요?",
       "faq.a5": "광안리해수욕장까지 도보 약 5분이고, 광안대교가 정면으로 보입니다. 광안리 드론쇼는 보통 매주 토요일(동절기 19:00·21:00)에 열리며 기상 상황에 따라 변동될 수 있습니다. 숙소 안에서는 드론쇼가 보이지 않으니 해변으로 나가서 관람해 주세요.",
       "faq.q6": "체크인·체크아웃 시간은 언제인가요? 셀프 체크인과 주차는 어떻게 하나요?",
-      "faq.a6": "체크인은 16:00부터, 체크아웃은 11:00까지입니다. 셀프 체크인으로, 체크인 당일 도어 비밀번호를 메시지로 보내드립니다. 전용 주차 공간은 없고 건물 인근 유료 공영주차장을 이용하시면 됩니다. 밤 10시 이후에는 정숙해 주시고, 실내와 테라스는 금연입니다.",
+      "faq.a6": "체크인은 16:00부터, 체크아웃은 11:00까지입니다. 셀프 체크인으로, 체크인 당일 도어 비밀번호를 메시지로 보내드립니다. 전용 주차 공간은 없고, 숙소 바로 앞(도보 30초)에 유료 공영주차장이 있으며 반경 2km 안에 다른 공영주차장 3개가 더 있습니다. 밤 10시 이후에는 정숙해 주시고, 실내와 테라스는 금연입니다.",
       "faq.q7": "어떻게 예약하나요?",
       "faq.a7": "에어비앤비, 아고다, 부킹닷컴, 네이버에서 직접 예약할 수 있습니다. 그 밖에 궁금한 점은 인스타그램(@haedam_gwangan)으로 메시지 주세요.",
 
