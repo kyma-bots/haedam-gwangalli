@@ -70,6 +70,11 @@ button {
   color: var(--ivory);
 }
 
+/* Keep Korean words whole when lines wrap (e.g. 도보 / 5분) */
+html[lang="ko"] body {
+  word-break: keep-all;
+}
+
 :focus-visible {
   outline: 2px solid var(--brass);
   outline-offset: 3px;
